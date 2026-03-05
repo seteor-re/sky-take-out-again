@@ -53,6 +53,7 @@
 
         <dependency>
             <groupId>org.projectlombok</groupId>
+            <version>1.18.38</version>
             <artifactId>lombok</artifactId>
         </dependency>
 
